@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+}
+
+#container {
+    width: 200px;
+    height: 100px;
+    position: relative;
+    margin: 100px auto;
+}
+
+.point {
+    position: absolute;
+    bottom: 0;
+    width: 20px;
+    height: 20px;
+}
+
+.p1 { left: 0;     background-color: #33ff11; animation: anim1 1.2s infinite; }
+.p2 { left: 40px;  background-color: #1190ff; animation: anim2 1.8s infinite; }
+.p3 { left: 80px;  background-color: #a010ff; animation: anim3 0.9s infinite; }
+.p4 { left: 120px; background-color: #ff1050; animation: anim4 1.5s infinite; }
+.p5 { left: 160px; background-color: #ffa010; animation: anim5 0.7s infinite; }
+
+@keyframes anim1 { 50% { height: 70px; } }
+@keyframes anim2 { 50% { height: 100px; } }
+@keyframes anim3 { 50% { height: 50px; } }
+@keyframes anim4 { 50% { height: 80px; } }
+@keyframes anim5 { 50% { height: 40px; } }
